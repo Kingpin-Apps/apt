@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Wed, 09 Dec 2026 12:02:30 +0000
+Label: Kingpin Apps
+Origin: Kingpin Apps
+Suite: stable
+MD5Sum:
+ 68700df5621468ac48a341e16742d6b3             2949 main/binary-amd64/Packages
+ 75cfc3e32f1fe7f35fa3a84658f4c9c1             1048 main/binary-amd64/Packages.gz
+ 3f3837365f77a55cfd13d928cb3f0c23             2949 main/binary-arm64/Packages
+ a819654481f687a338f38418faae8d9d             1049 main/binary-arm64/Packages.gz
+SHA1:
+ 9d4fd6dab511bb1a2a017e2dc8ad83fda5ad1102             2949 main/binary-amd64/Packages
+ ed2c1ede21ed4b498cb63cf7703fd2a70436b529             1048 main/binary-amd64/Packages.gz
+ d3ad46ddab99abb2939e300a174692083ee3dd30             2949 main/binary-arm64/Packages
+ 3984c131c9d2936a299182ed9ce899e30035496d             1049 main/binary-arm64/Packages.gz
+SHA256:
+ 88e2177663b1a64d3cc2380716512df40e698bd1e66377eccbaa1f6791a12dc0             2949 main/binary-amd64/Packages
+ 30e42857736ee9f8f950a32280f7b356ce583f776d1b424a7faffb9b6c78548d             1048 main/binary-amd64/Packages.gz
+ d22d1086a6fe5a679e6d3304abad47d78a02ebf4efb40b06f1b903329f2ed7cf             2949 main/binary-arm64/Packages
+ 7ecc864d0b714aa4ffdd3fd46d5ceb5d5cc81c06675b7975eb62d77138073a6f             1049 main/binary-arm64/Packages.gz
+SHA512:
+ 435592be3f7d9f721a77eb6b9077152d6a9569fa32012b1b929a7228791b117a5f2dc035d0b90fa0d063a5a5cc7ddcce7e2b1c92c11783a9140d8d1711001a70             2949 main/binary-amd64/Packages
+ 9c70d439e6c3366f5f91a48b07e9aaf36bee3e2a7fe7424cd6d6fabae20cce4bdb83f2187233a290e6627723c749e4682d8e4484a51a00e5ec8486bd4f2ed7c6             1048 main/binary-amd64/Packages.gz
+ d50add7499b9463af3cfc7563ae490f465214ba49a5b22f8b0a2ecb9290686b3b37822e1de204151dded2aa69fbc0381da33715dd707e7683d403cd6aeb548a8             2949 main/binary-arm64/Packages
+ f743294bca180871f002669dc1888b2c5c57165da8a209770b0f8ae82896e6034ad5c80c5d969ec2a25b9cadfba56bd5b86c70f4a963197ee96bfd31158b6f39             1049 main/binary-arm64/Packages.gz

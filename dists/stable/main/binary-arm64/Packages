@@ -1,0 +1,63 @@
+Package: swift-cardano-multitool
+Architecture: arm64
+Version: 0.23.1
+Priority: optional
+Section: utils
+Maintainer: Kingpin Apps <hadderley@kingpinapps.com>
+Installed-Size: 195996
+Depends: libc6 (>= 2.35), libcurl4, libstdc++6, libgcc-s1
+Conflicts: scm
+Filename: pool/main/s/swift-cardano-multitool/swift-cardano-multitool_0.23.1_arm64.deb
+Size: 43414932
+MD5sum: 21013527c324a5ef01534d76ca0125d9
+SHA1: 011d0ffd9d4d0200227c8b9ee8d1bcca2b79be5a
+SHA256: 33faabc5c4db033338235e171ccd2eb9ef28a6ce13662c503e7846529f3f4e38
+SHA512: 5cc085c420bf4aaa04577883d08f3d41e630e1c567e0c66697dfb65e4a179900f213bb5b8555cc70f667bfc9d6b3dd35dcecdff26b76bb5255f5a0813ee69b3d
+Homepage: https://github.com/Kingpin-Apps/swift-cardano-multitool
+Description: TUI for Cardano blockchain interactions
+ scm manages the Cardano ecosystem from the terminal: installing and running
+ node software, generating keys, building and submitting transactions,
+ querying on-chain data, and working with air-gapped machines.
+
+Package: swift-cardano-multitool
+Architecture: arm64
+Version: 0.23.2
+Priority: optional
+Section: utils
+Maintainer: Kingpin Apps <hadderley@kingpinapps.com>
+Installed-Size: 195996
+Depends: libc6 (>= 2.35), libcurl4, libstdc++6, libgcc-s1
+Conflicts: scm
+Filename: pool/main/s/swift-cardano-multitool/swift-cardano-multitool_0.23.2_arm64.deb
+Size: 43439652
+MD5sum: 057d42e3d2ef2aeef5fde52b47383ed3
+SHA1: 843af250e3b64a5b87de6ff03df5658a54d1503b
+SHA256: b9bdbabee3bfcd159ab65eb38b59f2130274f816d6a3ae8d139584eeeaa23836
+SHA512: bb2241032cf0ccda096fbf5b75eeb669a1ef72bb9694d4eaf24b6ae4d95c4fb5c90a1323d6615ccfdbd6344b4055742842a8a7064102640c4767f594402d4c6a
+Homepage: https://github.com/Kingpin-Apps/swift-cardano-multitool
+Description: TUI for Cardano blockchain interactions
+ scm manages the Cardano ecosystem from the terminal: installing and running
+ node software, generating keys, building and submitting transactions,
+ querying on-chain data, and working with air-gapped machines.
+
+Package: swift-cardano-multitool
+Architecture: arm64
+Version: 0.23.3
+Priority: optional
+Section: utils
+Maintainer: Kingpin Apps <hadderley@kingpinapps.com>
+Installed-Size: 196072
+Depends: libc6 (>= 2.35), libcurl4, libstdc++6, libgcc-s1
+Conflicts: scm
+Filename: pool/main/s/swift-cardano-multitool/swift-cardano-multitool_0.23.3_arm64.deb
+Size: 43420844
+MD5sum: 8f75e6e739b28fbf53bf1c4a70a9eb07
+SHA1: fa31b381d3014eb7ab54cb0abe245b03d4dc99c6
+SHA256: b412b3224d764fcb9c93c8adfbb01939d4fbc0f0570161e88784ee1520455803
+SHA512: 86ef08e8030596d938aafc5d9a6953aa97dbea39b994bfe313d80641550560064ec1c0b087a6c3eb7a8f5331fd46f2eabc0bd0bae908bbb8f3f346b03834f559
+Homepage: https://github.com/Kingpin-Apps/swift-cardano-multitool
+Description: TUI for Cardano blockchain interactions
+ scm manages the Cardano ecosystem from the terminal: installing and running
+ node software, generating keys, building and submitting transactions,
+ querying on-chain data, and working with air-gapped machines.
+
